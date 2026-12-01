@@ -65,8 +65,8 @@ SmartAmor Admin是一个基于AI大模型的非晶合金材料与工艺智能优
 
 1. **克隆项目**
    ```bash
-   git clone <https://github.com/265532/smart-amor-admin>
-   cd smart-amor-admin
+   git clone <https://github.com/mllbmy/jinggong-xinzuo>
+   cd jinggong-xinzuo
    ```
 
 2. **安装依赖**
@@ -116,7 +116,7 @@ pnpm preview
 ## 📁 项目结构
 
 ```
-smart-amor-admin/
+jinggong-xinzuo/
 ├── public/                 # 静态资源
 │   ├── logo.jpg           # 应用Logo
 │   ├── bg.jpg             # 背景图片
@@ -346,8 +346,8 @@ chore: 构建过程或辅助工具变动
 ## 📞 联系我们
 
 - 项目作者：[Leo]
-- 项目地址：[https://github.com/265532/smart-amor-admin]
-- 问题反馈：[Issues](https://github.com/265532/smart-amor-admin/issues)
+- 项目地址：[https://github.com/mllbmy/jinggong-xinzuo]
+- 问题反馈：[Issues](https://github.com/mllbmy/jinggong-xinzuo/issues)
 
 ## 🙏 致谢
 
@@ -367,7 +367,7 @@ chore: 构建过程或辅助工具变动
 
 ## 🌐 在线演示
 
-演示地址（GitHub Pages 纯静态托管）：**https://mllbmy.github.io/smart-amor-admin/**
+演示地址（GitHub Pages 纯静态托管）：**https://mllbmy.github.io/jinggong-xinzuo/**
 
 - 演示版前端内置示例数据（见 `src/demo/`），**无需后端服务**即可完整浏览全部页面
 - 演示数据均为构造的示例值，不代表真实检测结果或实验结论
@@ -389,5 +389,5 @@ pnpm dev -- --mode demo
 
 ```bash
 pnpm build                                                   # 正式构建（读取 .env.production）
-pnpm exec vite build --mode demo --base=/smart-amor-admin/   # 演示构建（GitHub Pages 子路径）
+pnpm exec vite build --mode demo --base=/jinggong-xinzuo/   # 演示构建（GitHub Pages 子路径）
 ```
