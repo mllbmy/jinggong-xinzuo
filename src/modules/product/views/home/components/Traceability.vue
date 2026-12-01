@@ -125,7 +125,7 @@ const handleDownload = (record: any) => {
   ];
   wrap.innerHTML =
     '<div style="font-size:22px;font-weight:700;letter-spacing:2px;">批次溯源报告</div>' +
-    '<div style="color:#0e7490;font-size:12px;margin-top:6px;">晶工巧匠 · 非晶合金材料与工艺智能优化系统</div>' +
+    '<div style="color:#0e7490;font-size:12px;margin-top:6px;">晶工芯作 · 非晶合金材料与工艺智能优化系统</div>' +
     '<div style="height:2px;background:#0e7490;margin:14px 0 20px;"></div>' +
     '<div style="font-size:14px;font-weight:600;margin-bottom:8px;">一、批次基本信息</div>' +
     '<table style="width:100%;border-collapse:collapse;font-size:13px;">' +
